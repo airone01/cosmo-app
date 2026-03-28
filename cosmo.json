@@ -1,0 +1,9 @@
+{
+  "desktop": {
+    "gnome": true
+  },
+  "schemaVersion": 1,
+  "system": {
+    "timezone": "America/New_York"
+  }
+}
